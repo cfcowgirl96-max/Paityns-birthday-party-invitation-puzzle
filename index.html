@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Paityn's Birthday Party Invitation</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app" aria-label="Invitation puzzle">
+    <header class="top">
+      <h1>Paityn's birthday party invitation</h1>
+      <p id="prompt" class="prompt">Please complete the puzzle to find out what's inside.</p>
+      <p class="hint">Drag the pieces into the dotted spots. They will snap in when correct.</p>
+    </header>
+
+    <section class="stage" aria-label="Puzzle stage">
+      <div id="frame" class="frame" aria-label="Puzzle board">
+        <div id="board" class="board" role="grid" aria-label="Puzzle grid"></div>
+      </div>
+
+      <div class="trayWrap" aria-label="Puzzle pieces">
+        <div class="trayTitle">Pieces</div>
+        <div id="tray" class="tray"></div>
+      </div>
+    </section>
+
+    <div id="doneOverlay" class="doneOverlay" aria-hidden="true">
+      <div class="doneCard">
+        <div class="doneTitle">🎉 You did it! 🎉</div>
+        <div class="doneText">Listen for the message!</div>
+        <button id="replayBtn" class="btn" type="button">Replay audio 🔊</button>
+      </div>
+    </div>
+
+    <audio id="inviteAudio" preload="auto" playsinline>
+      <source src="invite-audio.m4a" type="audio/mp4" />
+    </audio>
+
+    <canvas id="confetti" class="confetti" aria-hidden="true"></canvas>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
